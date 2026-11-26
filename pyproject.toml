@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=40.8", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "osg-build"
+dynamic = ["version", "description", "license", "authors", "maintainers", "urls"]
+requires-python = ">=3.6"
+dependencies = [
+    "importlib_resources",
+    "koji>=1.33",
+    "dataclasses; python_version < '3.7'",
+]
+
+[project.scripts]
+koji-blame = "osgbuild.koji_blame:entrypoint"
+koji-build-table = "osgbuild.koji_build_table:main"
+osg-build = "osgbuild.main:entrypoint"
+osg-import-srpm = "osgbuild.importer:main"
+osg-koji = "osgbuild.osg_koji:main"
+osg-promote = "osgbuild.promoter:entrypoint"
+osg-sign = "osgbuild.osg_sign:entrypoint"
