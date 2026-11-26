@@ -4,3 +4,4 @@ _final_srpm_contents/
 _build_results/
 /build
 *.egg-info
+uv.lock
