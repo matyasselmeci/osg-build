@@ -23,7 +23,7 @@ jobs:
         run: |
           dnf -y install epel-release
           # Runtime deps of osg-build-base and osg-build-koji (rpm/osg-build.spec), plus gpg for osg-promote
-          dnf -y install git-core python3 subversion rpm-build rpmlint wget quilt epel-rpm-macros python3-koji gnupg2
+          dnf -y install git-core python3 subversion rpm-build rpmlint quilt epel-rpm-macros python3-koji gnupg2
           if [ "${{ matrix.el }}" = 8 ]; then
             dnf -y install python3-dataclasses python3-importlib-resources
           fi
